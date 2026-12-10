@@ -5,7 +5,7 @@ display_name_en: Life Decision Guide
 description: 用「接口清单 → 母口定位 → 插拔成本」三步，把社会现象、制度变迁、组织行为拆成可核的结构分析。适用于解释「为什么改不动」「为什么人拔不掉」「为什么换了一批人还是一样」，也适用于「我该不该走」「这份工作／这段关系要不要断」这类人生去留判断；「要不要签这份合同、买这套房、读这个学位」这类进不进的问题，先查退出通道（第 0 步）。给出判据，不给情绪。
 description_zh: 把「离不开」拆成一张接口清单——三步定位你身上的社会关系接口、找到握着母口的那一根、算出拔掉要付多少。
 description_en: "A three-step structural method for why people and institutions cannot change: list the interfaces, locate the dominant one, price the cost of exit."
-version: 1.1.6
+version: 1.2.0
 author: 一坡
 examples_zh:
   - 我在这个单位待了八年，明知道没前途，为什么就是走不了
@@ -129,7 +129,7 @@ examples_en:
 ```
 references/
 ├── 00-索引.md           全谱系速查（先查这里）
-├── 01-律目全谱.md        72 条判据正文：原生六律 + 他者化 + 衍生六律 + 增量律（主件）
+├── 01-律目全谱.md        73 条目正文（正编 72 ＋ 补条三）：原生六律 + 他者化 + 衍生六律 + 增量律（主件）
 ├── 02-操作判据.md        三问 / 五问 / 六种误读
 └── 07-体系层七律.md      身体母口、绕开、竞速拔线、自爆、暴力底座、权责分离、筛选收割
 ```
