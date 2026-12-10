@@ -132,7 +132,7 @@
 
 会放。正在做 Gitee 镜像，因为国内访问 GitHub 经常不顺。
 
-**镜像站**（只读，收录开头、三步法、两段示例、操作判据）：<https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
+**镜像站**（只读，收录开头、第 0 步与三步法、两段示例、操作判据）：<https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
 
 判据全文（5 万字）始终以仓库里的 `references/01-律目全谱.md` 为准——**镜像站不保证同步。**
 
