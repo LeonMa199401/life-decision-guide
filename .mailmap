@@ -1,0 +1,17 @@
+# .mailmap —— 作者身份归并（2026-12-11 立）
+#
+# 背景：本仓库历史中出现过三个作者邮箱，同一人被 Gitee / GitHub 统计成三个贡献者：
+#   479098263@qq.com                      ×37  （主身份）
+#   yipo@users.noreply.github.com         ×5
+#   leonma19940126@users.noreply.github.com ×2
+# 形态与防封清单第 3 条「一个仓库出现多个作者」相同，故在显示层归并。
+#
+# 说明：.mailmap 只影响 git log / shortlog 的显示归并，不改写任何提交，
+#       也不改 Gitee 网页侧的贡献者计数（那个按 commit email 原样统计）。
+#       真正归一只能改写历史 —— 本仓库不做。
+
+# 第三行针对本地保险引用 refs/backup/github-old-4d7d22a（11-22 被覆盖的旧 GitHub 历史，
+# 23 个提交，不推送、不可见于 Gitee）。归并只为让任何 --all 统计也只剩一人。
+一坡 <479098263@qq.com> <yipo@users.noreply.github.com>
+一坡 <479098263@qq.com> LeonMa <leonma19940126@users.noreply.github.com>
+一坡 <479098263@qq.com> LeonMa199401 <479098263@qq.com>
