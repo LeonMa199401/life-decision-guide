@@ -1,5 +1,15 @@
 # Life Decision Guide
 
+> **星星之火，可以燎原。** *A single spark can start a prairie fire.*
+>
+> **放弃幻想，准备斗争。** *Abandon illusions, prepare to struggle.*
+
+**唯物辩证法 · 斗争 · 博弈** ｜ *Materialist Dialectics · Struggle · Bargaining*
+
+🌐 **个人主页 / Personal site** → <https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
+
+<!-- one-po-slogan -->
+
 **72 criteria for mapping the social relationships you are locked into, and pricing the cost of leaving each one.**
 
 > This is an English summary. The full text — 50,000 Chinese characters, 72 criteria with their failure conditions — is in Chinese, in [`references/01-律目全谱.md`](references/01-律目全谱.md). The point of this page is to let you decide whether it is worth having someone translate it for you.
