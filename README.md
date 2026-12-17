@@ -2,6 +2,16 @@
 
 # 人生决策指南 · Life Decision Guide
 
+> **星星之火，可以燎原。** *A single spark can start a prairie fire.*
+>
+> **放弃幻想，准备斗争。** *Abandon illusions, prepare to struggle.*
+
+**唯物辩证法 · 斗争 · 博弈** ｜ *Materialist Dialectics · Struggle · Bargaining*
+
+🌐 **个人主页 / Personal site** → <https://life-decision-guide-59628.app.workbuddy.host/?sharecode=V7XBZUB5MQ>
+
+<!-- one-po-slogan -->
+
 [![Gitee star](https://gitee.com/leonma19940126/life-decision-guide/badge/star.svg?theme=dark)](https://gitee.com/leonma19940126/life-decision-guide/stargazers)
 [![Gitee fork](https://gitee.com/leonma19940126/life-decision-guide/badge/fork.svg?theme=dark)](https://gitee.com/leonma19940126/life-decision-guide/members)
 [![license](https://img.shields.io/badge/license-CC%20BY--NC--ND%204.0-lightgrey)](LICENSE)
