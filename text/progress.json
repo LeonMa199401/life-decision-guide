@@ -1,0 +1,14 @@
+{
+ "updated": "2027-01-02",
+ "course": "ldg",
+ "total": 37,
+ "published": [
+  {
+   "id": "01",
+   "title": "序言：这本书怎么用",
+   "short_title": "序言：这本书怎么用",
+   "rel": "text/01-序言_这本书怎么用.md",
+   "date": "2027-01-02"
+  }
+ ]
+}
